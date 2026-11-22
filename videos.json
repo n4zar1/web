@@ -1,5 +1,10 @@
 [
  {
+  "id": "_pOgUMH-jCw",
+  "titulo": "Reto de analista SOC: ¿encuentras al intruso en 10 segundos?",
+  "fecha": "2026-11-22T18:30:32+00:00"
+ },
+ {
   "id": "fHPz0Cwsfn0",
   "titulo": "Cómo activar la protección contra ransomware de Windows",
   "fecha": "2026-11-22T14:00:29+00:00"
@@ -23,10 +28,5 @@
   "id": "GuF7lzjmDgk",
   "titulo": "Cómo pillaron al hacker de BreachForums: un solo inicio de sesión",
   "fecha": "2026-11-20T18:30:19+00:00"
- },
- {
-  "id": "DZUuAy_HnWs",
-  "titulo": "Estafa del falso banco: si te pide acercar la tarjeta al móvil",
-  "fecha": "2026-11-20T14:00:08+00:00"
  }
 ]
