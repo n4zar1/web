@@ -1,5 +1,10 @@
 [
  {
+  "id": "fHPz0Cwsfn0",
+  "titulo": "Cómo activar la protección contra ransomware de Windows",
+  "fecha": "2026-11-22T14:00:29+00:00"
+ },
+ {
   "id": "2ByxWA8aCI4",
   "titulo": "Fatiga de MFA: qué es y cómo se detecta en Entra ID",
   "fecha": "2026-11-21T18:30:18+00:00"
@@ -23,10 +28,5 @@
   "id": "DZUuAy_HnWs",
   "titulo": "Estafa del falso banco: si te pide acercar la tarjeta al móvil",
   "fecha": "2026-11-20T14:00:08+00:00"
- },
- {
-  "id": "gjK4sfWJEkA",
-  "titulo": "Cómo detectar un ransomware antes de que cifre: las 3 señales",
-  "fecha": "2026-11-19T18:30:12+00:00"
  }
 ]
