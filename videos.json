@@ -1,5 +1,10 @@
 [
  {
+  "id": "cuWQVSkpjmA",
+  "titulo": "XSS: una reseña que roba tu cuenta sin la contraseña (y cómo lo caza un analista) ⭐",
+  "fecha": "2026-11-26T18:30:08+00:00"
+ },
+ {
   "id": "em6MSoY4rDE",
   "titulo": "Reto de analista SOC: ¿qué línea delata este correo falso del banco?",
   "fecha": "2026-11-25T18:30:32+00:00"
@@ -23,10 +28,5 @@
   "id": "2ByxWA8aCI4",
   "titulo": "Fatiga de MFA: qué es y cómo se detecta en Entra ID",
   "fecha": "2026-11-21T18:30:18+00:00"
- },
- {
-  "id": "Bn31cgsun6M",
-  "titulo": "Cómo ver qué teclados tiene conectados tu PC ⌨",
-  "fecha": "2026-11-21T14:00:36+00:00"
  }
 ]
