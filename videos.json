@@ -1,5 +1,10 @@
 [
  {
+  "id": "RkhbyQrOF2E",
+  "titulo": "Cómo saber si una tienda de Black Friday es falsa",
+  "fecha": "2026-11-27T14:00:29+00:00"
+ },
+ {
   "id": "cuWQVSkpjmA",
   "titulo": "XSS: una reseña que roba tu cuenta sin la contraseña (y cómo lo caza un analista) ⭐",
   "fecha": "2026-11-26T18:30:08+00:00"
@@ -23,10 +28,5 @@
   "id": "fHPz0Cwsfn0",
   "titulo": "Cómo activar la protección contra ransomware de Windows",
   "fecha": "2026-11-22T14:00:29+00:00"
- },
- {
-  "id": "2ByxWA8aCI4",
-  "titulo": "Fatiga de MFA: qué es y cómo se detecta en Entra ID",
-  "fecha": "2026-11-21T18:30:18+00:00"
  }
 ]
