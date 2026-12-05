@@ -1,5 +1,10 @@
 [
  {
+  "id": "lS9Sy5G0sKw",
+  "titulo": "SMS del paquete retenido: por qué te da error al pagar",
+  "fecha": "2026-12-05T14:00:39+00:00"
+ },
+ {
   "id": "vPP_wfZ4LSQ",
   "titulo": "Tenías la verificación en dos pasos y aun así entraron: phishing con intermediario",
   "fecha": "2026-12-04T18:30:27+00:00"
@@ -23,10 +28,5 @@
   "id": "TgAqJzh5dZA",
   "titulo": "Reto de analista SOC: ¿cuál de estos 6 inicios de sesión es un intruso?",
   "fecha": "2026-12-02T18:30:33+00:00"
- },
- {
-  "id": "51BZ8WO1kRc",
-  "titulo": "Cómo ver si tu WhatsApp está abierto en otro aparato",
-  "fecha": "2026-12-02T14:00:05+00:00"
  }
 ]
