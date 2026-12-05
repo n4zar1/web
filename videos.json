@@ -1,5 +1,10 @@
 [
  {
+  "id": "vPP_wfZ4LSQ",
+  "titulo": "Tenías la verificación en dos pasos y aun así entraron: phishing con intermediario",
+  "fecha": "2026-12-04T18:30:27+00:00"
+ },
+ {
   "id": "qcloAGjsbrg",
   "titulo": "Cómo ver qué apps saben dónde estás siempre",
   "fecha": "2026-12-04T14:00:17+00:00"
@@ -23,10 +28,5 @@
   "id": "51BZ8WO1kRc",
   "titulo": "Cómo ver si tu WhatsApp está abierto en otro aparato",
   "fecha": "2026-12-02T14:00:05+00:00"
- },
- {
-  "id": "S8EnlTJw2VU",
-  "titulo": "Reto de analista SOC: ¿cuál de estos 5 procesos de Windows es un virus?",
-  "fecha": "2026-11-29T18:30:18+00:00"
  }
 ]
