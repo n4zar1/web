@@ -1,5 +1,15 @@
 [
  {
+  "id": "qgPRyofR69c",
+  "titulo": "Pass-the-hash: entrar SIN tu contraseña (y así lo ve el SOC)",
+  "fecha": "2026-12-14T18:30:12+00:00"
+ },
+ {
+  "id": "FfiqPdzYiEM",
+  "titulo": "Cómo saber si la llamada de tu banco es falsa",
+  "fecha": "2026-12-14T14:00:01+00:00"
+ },
+ {
   "id": "OXaWF7p06sY",
   "titulo": "DUPLICADO DE SIM: cómo saber si te lo han hecho y cómo protegerte",
   "fecha": "2026-12-13T18:30:09+00:00"
@@ -18,15 +28,5 @@
   "id": "SL9WfS1KHT4",
   "titulo": "¿Una guerra nuclear SILBANDO? El mito de Kevin Mitnick",
   "fecha": "2026-12-12T17:06:18+00:00"
- },
- {
-  "id": "VrV5cokWo70",
-  "titulo": "El HACKER más buscado de la historia | Kevin Mitnic",
-  "fecha": "2026-12-12T17:05:18+00:00"
- },
- {
-  "id": "M694wiJAdMc",
-  "titulo": "QR falso en el parquímetro: cómo saber si es una pegatina",
-  "fecha": "2026-12-12T14:00:04+00:00"
  }
 ]
