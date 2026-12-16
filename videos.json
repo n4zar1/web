@@ -1,5 +1,15 @@
 [
  {
+  "id": "ejkI0oaiTuk",
+  "titulo": "Reto de analista SOC: ¿qué cuenta de Windows no debería existir?",
+  "fecha": "2026-12-15T18:30:16+00:00"
+ },
+ {
+  "id": "9PYz1syMiNA",
+  "titulo": "¿Es peligroso cargar el móvil en el USB del aeropuerto?",
+  "fecha": "2026-12-15T14:00:05+00:00"
+ },
+ {
   "id": "qgPRyofR69c",
   "titulo": "Pass-the-hash: entrar SIN tu contraseña (y así lo ve el SOC)",
   "fecha": "2026-12-14T18:30:12+00:00"
@@ -18,15 +28,5 @@
   "id": "d5xghmuEKTo",
   "titulo": "Cómo ver y borrar lo que graba tu Alexa o Google Home",
   "fecha": "2026-12-13T14:00:16+00:00"
- },
- {
-  "id": "f20gPJdoht0",
-  "titulo": "Reto de analista SOC: ¿cuál de estas 6 conexiones es un intruso?",
-  "fecha": "2026-12-12T18:30:37+00:00"
- },
- {
-  "id": "SL9WfS1KHT4",
-  "titulo": "¿Una guerra nuclear SILBANDO? El mito de Kevin Mitnick",
-  "fecha": "2026-12-12T17:06:18+00:00"
  }
 ]
