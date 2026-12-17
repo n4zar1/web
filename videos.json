@@ -1,5 +1,10 @@
 [
  {
+  "id": "4M5UcU0NdwY",
+  "titulo": "Kerberoasting: piden un ticket y rompen la contraseña en casa",
+  "fecha": "2026-12-17T18:30:08+00:00"
+ },
+ {
   "id": "n1rkEW4nN_E",
   "titulo": "¿Tu móvil BLOQUEADO enseña el código del banco?",
   "fecha": "2026-12-17T14:00:12+00:00"
@@ -23,10 +28,5 @@
   "id": "9PYz1syMiNA",
   "titulo": "¿Es peligroso cargar el móvil en el USB del aeropuerto?",
   "fecha": "2026-12-15T14:00:05+00:00"
- },
- {
-  "id": "qgPRyofR69c",
-  "titulo": "Pass-the-hash: entrar SIN tu contraseña (y así lo ve el SOC)",
-  "fecha": "2026-12-14T18:30:12+00:00"
  }
 ]
