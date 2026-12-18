@@ -1,5 +1,10 @@
 [
  {
+  "id": "tePcZhEEwvU",
+  "titulo": "¿Te piden un CÓDIGO «por error»? Así te roban el WhatsApp",
+  "fecha": "2026-12-18T14:00:53+00:00"
+ },
+ {
   "id": "4M5UcU0NdwY",
   "titulo": "Kerberoasting: piden un ticket y rompen la contraseña en casa",
   "fecha": "2026-12-17T18:30:08+00:00"
@@ -23,10 +28,5 @@
   "id": "ejkI0oaiTuk",
   "titulo": "Reto de analista SOC: ¿qué cuenta de Windows no debería existir?",
   "fecha": "2026-12-15T18:30:16+00:00"
- },
- {
-  "id": "9PYz1syMiNA",
-  "titulo": "¿Es peligroso cargar el móvil en el USB del aeropuerto?",
-  "fecha": "2026-12-15T14:00:05+00:00"
  }
 ]
