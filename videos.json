@@ -1,5 +1,10 @@
 [
  {
+  "id": "CiZ87ixSut0",
+  "titulo": "PsExec: así SALTA un intruso de PC en PC y así lo ve el SOC",
+  "fecha": "2026-12-20T18:30:30+00:00"
+ },
+ {
   "id": "1EQtNULcD5o",
   "titulo": "¿Tu FOTO dice dónde vives? Quítala con 2 ajustes",
   "fecha": "2026-12-20T14:00:03+00:00"
@@ -23,10 +28,5 @@
   "id": "tePcZhEEwvU",
   "titulo": "¿Te piden un CÓDIGO «por error»? Así te roban el WhatsApp",
   "fecha": "2026-12-18T14:00:53+00:00"
- },
- {
-  "id": "4M5UcU0NdwY",
-  "titulo": "Kerberoasting: piden un ticket y rompen la contraseña en casa",
-  "fecha": "2026-12-17T18:30:08+00:00"
  }
 ]
