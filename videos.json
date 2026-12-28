@@ -1,5 +1,15 @@
 [
  {
+  "id": "JqE3T5dazDQ",
+  "titulo": "Así APAGAN tu antivirus con un driver FIRMADO (BYOVD)",
+  "fecha": "2026-12-28T18:30:37+00:00"
+ },
+ {
+  "id": "0w7ldi3M04k",
+  "titulo": "¿Esa FOTO es FALSA? Cómo saberlo en 10 segundos",
+  "fecha": "2026-12-28T14:00:21+00:00"
+ },
+ {
   "id": "Hy1ps6v28i8",
   "titulo": "Cómo hacer reels con IA paso a paso: descarga y uso del Kit de Reels",
   "fecha": "2026-12-27T22:51:57+00:00"
@@ -18,15 +28,5 @@
   "id": "Z7NumdFuwSo",
   "titulo": "¿Tus ARCHIVOS en la nube del ATACANTE? Así lo ve el SOC",
   "fecha": "2026-12-26T18:30:30+00:00"
- },
- {
-  "id": "8cQQ_titpM8",
-  "titulo": "¿Este CAJERO está MANIPULADO? Míralo antes de meter la tarjeta",
-  "fecha": "2026-12-26T14:00:29+00:00"
- },
- {
-  "id": "GMR_PhAYenw",
-  "titulo": "Reto SOC: ¿qué orden de PowerShell viene CODIFICADA?",
-  "fecha": "2026-12-25T18:30:39+00:00"
  }
 ]
